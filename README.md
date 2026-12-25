@@ -86,7 +86,7 @@ Code: Apache License 2.0, see [LICENSE](./LICENSE). Concept, design, sound desig
 ## About the author
 
 Sinaida Krivchenko is a new media artist based in Prague. She works with
-interactive projections, TouchDesigner, GLSL shaders, web applications, and generative art. Portfolio and contact: [sinaida.eu](https://sinaida.eu).
+interactive projections, TouchDesigner, GLSL shaders, web applications, and generative art. Portfolio and contact: [sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/).
 
 #NewMedia #NewMediaArt #GenerativeArt #CreativeCoding #WebAudio #FocusTool #FLINTA #flintaartist
 
