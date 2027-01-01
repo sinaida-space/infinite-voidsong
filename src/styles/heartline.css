@@ -1,6 +1,6 @@
-/* Pac-Man popup: a window like the others, over a dimmed page. */
+/* Heartline popup: a window like the others, over a dimmed page. */
 
-.pac {
+.heartline {
   position: fixed;
   inset: 0;
   z-index: 300; /* above the storage notice */
@@ -12,17 +12,17 @@
   overflow-y: auto;
 }
 
-html.pac-open {
+html.heartline-open {
   overflow: hidden;
 }
 
-.pac__win {
+.heartline__win {
   width: min(94vw, 480px);
   outline: none;
   background: rgba(5, 5, 5, 0.96);
 }
 
-.pac__hud {
+.heartline__hud {
   margin: 0 0 10px;
   font-family: var(--font-ui), monospace;
   font-size: 0.85rem;
@@ -33,7 +33,7 @@ html.pac-open {
   text-overflow: ellipsis;
 }
 
-.pac__canvas {
+.heartline__canvas {
   display: block;
   margin: 0 auto;
   max-width: 100%;
@@ -43,7 +43,7 @@ html.pac-open {
   image-rendering: pixelated;
 }
 
-.pac__hint {
+.heartline__hint {
   margin: 10px 0 0;
   font-size: 0.75rem;
   line-height: 1.5;
@@ -52,7 +52,7 @@ html.pac-open {
 }
 
 /* The popup carries its own window styles: the 404 page does not load the app's ui.css. */
-.pac .win {
+.heartline .win {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -63,7 +63,7 @@ html.pac-open {
   font-family: var(--font-ui), 'Courier New', monospace;
 }
 
-.pac .win__bar {
+.heartline .win__bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -72,7 +72,7 @@ html.pac-open {
   border-bottom: 1px solid rgba(205, 0, 0, 0.22);
 }
 
-.pac .win__title {
+.heartline .win__title {
   font-size: 1.35rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -80,7 +80,7 @@ html.pac-open {
   text-shadow: 0 0 6px rgba(255, 60, 60, 0.6), 0 0 16px rgba(205, 0, 0, 0.45);
 }
 
-.pac .win__close {
+.heartline .win__close {
   appearance: none;
   border: 1px solid var(--gunmetal);
   background: none;
@@ -92,12 +92,12 @@ html.pac-open {
   cursor: pointer;
 }
 
-.pac .win__close:hover,
-.pac .win__close:focus-visible {
+.heartline .win__close:hover,
+.heartline .win__close:focus-visible {
   border-color: var(--red-text);
   color: var(--red-text);
 }
 
-.pac .win__body {
+.heartline .win__body {
   padding: 18px 20px 20px;
 }

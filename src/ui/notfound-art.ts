@@ -18,7 +18,7 @@ async function mountNotFoundArt(): Promise<void> {
     img.src = `/404/${pick}`;
 
     // A small secret: the monster opens a hidden game (loaded only when it is asked for).
-    const open = (): void => { void import('./pacman').then((m) => m.openPacman()); };
+    const open = (): void => { void import('./heartline').then((m) => m.openHeartline()); };
     img.style.cursor = 'pointer';
     img.tabIndex = 0;
     img.setAttribute('role', 'button');

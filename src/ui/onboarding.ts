@@ -328,7 +328,7 @@ export function mountOnboarding(root?: HTMLElement, options: OnboardingOptions =
     // The same hidden game as the wordmark in the app (loaded only when asked for).
     title.style.cursor = 'pointer';
     title.addEventListener('click', () => {
-      void import('./pacman').then((m) => m.openPacman());
+      void import('./heartline').then((m) => m.openHeartline());
     });
     body.insertBefore(title, actions);
 
