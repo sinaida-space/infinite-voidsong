@@ -19,7 +19,7 @@ export function mountApp(root: HTMLElement): void {
   // A small secret: the wordmark opens a hidden game (loaded only when it is asked for).
   heading.style.cursor = 'pointer';
   heading.addEventListener('click', () => {
-    void import('./pacman').then((m) => m.openPacman());
+    void import('./heartline').then((m) => m.openHeartline());
   });
   root.appendChild(heading);
 
